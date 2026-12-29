@@ -1,0 +1,85 @@
+<!doctype html>
+<!--
+-->
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>给老朋友的一封信</title>
+  <meta name="description" content="我是忠华，欢迎写信给我。">
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-items: center;
+      padding: clamp(14px, 4vw, 60px); background: #e8eff3; color: #18324c;
+      font-family: "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+    }
+    main {
+      position: relative; width: min(100%, 48rem); min-width: 0; overflow-wrap: anywhere;
+      background: #fffefa; padding: clamp(24px, 7vw, 74px); border-radius: 4px;
+      box-shadow: 0 28px 60px -28px #28475c45, 0 2px 5px #28475c12;
+    }
+    main::before {
+      content: ""; display: block; position: absolute; inset: 0 0 auto; height: 6px;
+      background: repeating-linear-gradient(120deg,#205588 0 19px, transparent 19px 30px,
+                 #c4503b 30px 49px, transparent 49px 60px);
+    }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 8px }
+    .to { font-size: .95rem; letter-spacing: .12em; color: #3b596d; font-weight: 600 }
+    .stamp { width: clamp(100px, 24vw, 165px); flex: none; transform: rotate(4deg) }
+    h1 { font: bold clamp(2rem, 6.5vw, 3.6rem)/1.45 "Songti SC","Noto Serif CJK SC",serif;
+         margin: .5em 0 .65em; letter-spacing: .035em }
+    p { font-size: clamp(1rem,2.3vw,1.13rem); line-height: 2; margin: 1em 0; color: #30495d }
+    strong { color: #163b60 }
+    footer { margin-top: 2.1rem; border-top: 1px dashed #aebdc7; padding-top: 1.6rem }
+    a { display: inline-flex; align-items: center; gap: .75rem; max-width: 100%;
+        color: #174f89; text-decoration: underline; text-underline-offset: .28em;
+        font-size: 1.08rem; padding: .55em 0 }
+    a svg { flex: none }
+    a:hover, a:focus-visible { color: #ab3c25 }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px }
+    @media(max-width: 400px) {
+      .to { font-size: .9rem; letter-spacing: .02em }
+      h1 { font-size: 1.85rem }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="to">致老朋友</span>
+      <svg class="stamp" viewBox="0 0 170 112" aria-hidden="true">
+        <defs>
+          <linearGradient id="sky" x2="0" y2="1">
+            <stop stop-color="#427eaf"/><stop offset="1" stop-color="#badce4"/>
+          </linearGradient>
+        </defs>
+        <path fill="#ecf2ec" stroke="#fffefa" stroke-width="5" stroke-dasharray="1 7" stroke-linecap="round" d="M72 4h92v104H72z"/>
+        <path fill="url(#sky)" d="M79 11h78v90H79z"/>
+        <circle cx="132" cy="35" r="13" fill="#ffe8ba"/>
+        <path fill="#6494a7" d="M79 77l22-22 13 8 22-14 21 12v40H79z"/>
+        <path fill="#235576" d="M79 86l13-10 13 4 26-12 26-2v35H79z"/>
+        <path fill="#fffefa" d="M87 41l56-19-29 32-7-11z"/>
+        <path fill="#b5ccdf" d="M107 43l36-21-31 24-4 10z"/>
+        <g fill="none" stroke="#183e5e" stroke-width="1.4" opacity=".76">
+          <circle cx="66" cy="76" r="30"/><circle cx="66" cy="76" r="25"/>
+          <path d="M44 66h44M44 86h44M4 69q10-6 20-2t16 1M4 76q10-6 20-2t16 1M4 83q10-6 20-2t16 1"/>
+        </g>
+        <text x="66" y="80" text-anchor="middle" font-family="monospace" font-size="11" fill="#183e5e">HELLO</text>
+      </svg>
+    </header>
+    <h1>好久不见。</h1>
+    <p>我是<strong>忠华</strong></p>
+    <p>来自FS，工作在BJ</p>
+    <p></p>
+    <footer>
+      <a href="mailto:hello@example.com">
+        <svg width="23" height="20" viewBox="0 0 24 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+          <rect x="1" y="2" width="22" height="16" rx="2"/><path d="m2 4 10 8L22 4"/>
+        </svg>
+        <span>du.zhonghua80@gmail.com</span>
+      </a>
+    </footer>
+  </main>
+</body>
+</html>
